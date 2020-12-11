@@ -1,3 +1,6 @@
 * [Home](https://github.com/jlenoble/organon-main/wiki/Home)
-* [Test](https://github.com/jlenoble/organon-main/wiki/Test-page)
-  * [Test](https://github.com/jlenoble/organon-main/wiki/Another-test-page)
+* [Test page](https://github.com/jlenoble/organon-main/wiki/Test-page)
+* [Another test page](https://github.com/jlenoble/organon-main/wiki/Another-test-page)
+* [Create a project to remove a page](https://github.com/jlenoble/organon-main/projects)
+* [Add a dangling link within an actual page](https://github.com/jlenoble/organon-main/Test-page-2)
+* [Create an issue to remove a page](https://github.com/jlenoble/organon-main/Test-page-3)
