@@ -1,0 +1,1 @@
+This time it does create the page when clicking on an empty link within a page (and not the side bar). The reproducibility is not clear.
